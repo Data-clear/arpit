@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arpit Pachori · Portfolio</title>
+<meta name="claude:search" content="A personal portfolio of a business intelligence developer in freight logistics. Visitors scroll through screenshots and short case studies of an AWS-hosted analytics hub, an interactive profitability tree, a GenAI chat assistant and team performance dashboards, and can enlarge any screen. Deep sea-blue poster style, like a developer case-study site or online CV.">
+<link rel="artifact-thumbnail" href="i/03-compass-tree.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--deep:#061a2e;--card:#0f2f50;--line:#1d4469;--ink:#f2f7fc;--soft:#a9c3db;--sky:#8fd3ff;--pink:#ff5c8a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:700}h2{font-size:clamp(30px,4.2vw,48px);font-weight:300;letter-spacing:-.01em}h2 b{font-weight:700}
+a{color:var(--sky)}img{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.lede{color:var(--soft);max-width:68ch}
+button{font:inherit}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:rgba(6,26,46,.9);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:22px;align-items:center;height:60px;overflow-x:auto;white-space:nowrap}
+nav strong{margin-right:auto;font-size:17px}nav a{text-decoration:none;color:var(--soft);font-size:15px}nav a:hover{color:var(--ink)}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav><div class="w"><strong>Arpit Pachori</strong><a href="#hub">The Hub</a><a href="#compass">Business Compass</a><a href="#ai">AI</a><a href="#teams">Team boards</a><a href="#pbi">Power BI</a><a href="#build">How it's built</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:radial-gradient(1200px 600px at 80% 0,#12406a,transparent),var(--bg);padding:clamp(40px,7vw,90px) 0 70px}
+.hero .w{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,68px);font-weight:300;letter-spacing:-.02em}.hero h1 b{font-weight:700;display:block}
+.hero .role{color:var(--sky);font-weight:600;margin:18px 0 10px;font-size:18px}
+.shot{border-radius:14px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45);background:#000;cursor:zoom-in;padding:0;display:block;width:100%}
+.shot img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.figs div{border-top:2px solid var(--pink);padding-top:8px}.figs b{font-size:30px;display:block;line-height:1.1}.figs span{color:var(--soft);font-size:14px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.cta a{background:var(--pink);color:#fff;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.cta a.o{background:transparent;border:1px solid var(--sky);color:var(--sky)}
+.note{font-size:13px;color:var(--soft);margin-top:10px}
+@media(max-width:860px){.hero .w{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="w">
+  <div>
+    <h1>I turn freight data into <b>tools leaders use every day.</b></h1>
+    <p class="role">Business Intelligence Developer · Analytics &amp; AI Automation · Mumbai</p>
+    <p class="lede">At Clearship, a freight-forwarding group, I designed, built and run the Intelligence Hub: one secure login on AWS for Power BI reports, interactive dashboards and two GenAI features, used from the Chairman to the sales floor.</p>
+    <div class="figs"><div><b>~40</b><span>users, 4 roles</span></div><div><b>10+</b><span>modules shipped</span></div><div><b>99%</b><span>match on 9k+ shipments</span></div></div>
+    <div class="cta"><a href="#compass">See the work</a><a class="o" href="#contact">Get in touch</a></div>
+  </div>
+  <div>
+    <button class="shot" data-i="03-compass-tree" aria-label="Enlarge: Business Compass tree"><img src="i/03-compass-tree.jpg" alt="Business Compass: the company drawn as a tree, branches as offices and leaves as customers"></button>
+    <p class="note">All screens on this page use anonymised demo data: names are invented and amounts are scaled.</p>
+  </div>
+</div></header>
+
+<style>
+section{padding:clamp(56px,8vw,96px) 0}
+.alt{background:var(--deep)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;align-items:end;margin-bottom:34px}
+@media(max-width:800px){.head{grid-template-columns:1fr}}
+.duo{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,40px);align-items:center}
+.duo.r{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+@media(max-width:860px){.duo,.duo.r{grid-template-columns:1fr}.duo.r>:first-child{order:2}}
+.pts{list-style:none;padding:0;margin:16px 0 0}.pts li{padding:10px 0;border-top:1px solid var(--line)}.pts b{color:var(--sky)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}.tags span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:3px 10px;color:var(--soft)}
+h3{font-size:24px;margin-bottom:8px}
+</style>
+<section id="hub"><div class="w">
+  <div class="head"><h2>One login, <b>every answer</b></h2><p class="lede">The Hub is a role-based portal: each person sees only the dashboards, tools and data their role allows. Sales sees their own book; directors see the company.</p></div>
+  <div class="duo">
+    <button class="shot" data-i="01-hub-home" aria-label="Enlarge: Hub home"><img src="i/01-hub-home.jpg" alt="Intelligence Hub home screen with a card carousel of modules" loading="lazy"></button>
+    <div>
+      <h3>Clearship Intelligence Hub</h3>
+      <ul class="pts">
+        <li><b>Secure by design.</b> Hashed passwords in DynamoDB, signed session tokens, private data served only through login-checked Lambda APIs.</li>
+        <li><b>Built for the floor.</b> Sales Kit, Academy, Lead Harbour and dashboards sit side by side, with usage tracking for management.</li>
+        <li><b>One command to refresh.</b> Node.js pipelines read network Excel reports, compute metrics and publish to a private bucket.</li>
+      </ul>
+      <div class="tags"><span>AWS S3 + CloudFront</span><span>Lambda</span><span>API Gateway</span><span>DynamoDB</span><span>Power BI</span><span>HTML/JS</span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-color:var(--line) transparent}
+.rail figure{flex:0 0 min(78%,760px);scroll-snap-align:start;margin:0}
+.rail figcaption{padding-top:12px}.rail figcaption b{display:block;font-size:18px}.rail figcaption span{color:var(--soft);font-size:15px}
+.ctl{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.ctl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--sky);background:transparent;color:var(--sky);font-size:20px;cursor:pointer}
+.big{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0 0 36px}
+.big div{background:var(--card);border-radius:12px;padding:16px}.big b{font-size:clamp(26px,3vw,36px);color:var(--sky);display:block}.big span{font-size:14px;color:var(--soft)}
+@media(max-width:700px){.big{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="compass" class="alt"><div class="w">
+  <div class="head"><h2>Business Compass: <b>profit you can walk through</b></h2><p class="lede">The directors wanted top line, gross profit and volume in one place, plus which carriers and agents actually make money. I joined the ERP job data with the CRM task report and drew the business as objects people already understand.</p></div>
+  <div class="big"><div><b>9k+</b><span>shipments joined across two systems</span></div><div><b>99%</b><span>match rate after reconciliation</span></div><div><b>3</b><span>lenses: top line, GP, volume</span></div><div><b>Any</b><span>month range, by drag or shift-click</span></div></div>
+  <div class="rail" id="rail"></div>
+  <div class="ctl"><button id="prev" aria-label="Previous screen">‹</button><button id="next" aria-label="Next screen">›</button></div>
+</div></section>
+
+<section id="ai"><div class="w">
+  <div class="head"><h2>GenAI that <b>knows the business</b></h2><p class="lede">Two features run on Amazon Bedrock. Both answer from live, permission-checked data, never from guesses.</p></div>
+  <div class="duo r">
+    <div>
+      <h3>AiChimma, the Hub assistant</h3>
+      <p class="lede">Ask in English, Hindi or Hinglish. The model calls tools over the same data the dashboards use, so answers carry real figures and respect each user's role.</p>
+      <div class="tags"><span>Amazon Bedrock (Nova)</span><span>Tool use</span><span>Prompt design</span><span>Role-aware data</span></div>
+    </div>
+    <button class="shot" data-i="08-aichimma" aria-label="Enlarge: AiChimma chat"><img src="i/08-aichimma.jpg" alt="AiChimma chat panel answering top-customer and branch questions" loading="lazy"></button>
+  </div>
+  <div class="duo" style="margin-top:56px">
+    <button class="shot" data-i="09-lead-harbour" aria-label="Enlarge: Lead Harbour"><img src="i/09-lead-harbour.jpg" alt="Lead Harbour: scanned visiting cards with status, heat and follow-up per salesperson" loading="lazy"></button>
+    <div>
+      <h3>Lead Harbour, the card scanner</h3>
+      <p class="lede">At trade shows the team photographs visiting cards; AI reads them into leads, an offline queue holds them when the hall has no signal, and each salesperson gets a follow-up pipeline. Leads are later matched to booked shipments to show event return.</p>
+      <div class="tags"><span>Document AI / OCR</span><span>Offline queue</span><span>vCard &amp; Excel export</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="teams" class="alt"><div class="w">
+  <div class="head"><h2>Boards that <b>run the week</b></h2><p class="lede">Team performance and enablement tools, each built with the people who use them.</p></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+<style>
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.grid h3{font-size:20px;margin:14px 0 4px}.grid p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}}
+#pgrid img{aspect-ratio:auto}
+</style>
+
+<section id="pbi"><div class="w">
+  <div class="head"><h2>Power BI, <b>the finance core</b></h2><p class="lede">Receivables, collections and volume reports the directors open every morning. Complex DAX, drill-throughs and per-user URL filters, so each branch manager and salesperson sees only their own book. Customer names and amounts are masked here.</p></div>
+  <div class="grid" id="pgrid"></div>
+</div></section>
+
+<style>
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;counter-reset:s}
+.flow div{background:var(--card);border-radius:12px;padding:16px;position:relative;border-top:3px solid var(--sky)}
+.flow div:last-child{border-top-color:var(--pink)}
+.flow b{display:block;font-size:17px;margin-bottom:4px}.flow span{font-size:14px;color:var(--soft)}
+@media(max-width:900px){.flow{grid-template-columns:1fr}}
+.skills{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:56px}
+.skills h3{font-size:17px;color:var(--sky);margin-bottom:8px}.skills p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:800px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pbi{margin-top:56px;border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px}
+@media(max-width:760px){.pbi{grid-template-columns:1fr}}
+</style>
+<section id="build" class="alt"><div class="w">
+  <div class="head"><h2>How it's <b>built</b></h2><p class="lede">Reports stay where the teams already keep them. A single command does the rest, and nothing sensitive ever sits in a public bucket.</p></div>
+  <div class="flow">
+    <div><b>Network Excel</b><span>ERP exports, CRM and doc-team reports on the office share</span></div>
+    <div><b>Node.js build</b><span>reads, reconciles and computes metrics</span></div>
+    <div><b>Private S3</b><span>JSON data, never public</span></div>
+    <div><b>Lambda + API</b><span>checks the signed token and the user's role</span></div>
+    <div><b>Dashboard</b><span>HTML/JS page or Power BI report on the Hub</span></div>
+  </div>
+  <div class="skills">
+    <div><h3>BI &amp; analytics</h3><p>Power BI, DAX, Power Query, data modelling, KPI design, profitability and receivables analysis</p></div>
+    <div><h3>Cloud &amp; code</h3><p>AWS (S3, CloudFront, Lambda, API Gateway, DynamoDB), Node.js, JavaScript, Python, SQL</p></div>
+    <div><h3>AI</h3><p>Amazon Bedrock, LLM tool use, document AI, prompt design, AI-first building with Claude and Copilot</p></div>
+    <div><h3>Logistics</h3><p>Sea and air freight, carrier profitability, collect vs prepaid, shipment and documentation TAT</p></div>
+  </div>
+</div></section>
+
+<style>
+footer{background:var(--pink);color:#1a0610;padding:clamp(48px,7vw,80px) 0}
+footer h2{font-weight:700}footer .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:end}
+footer p{margin:6px 0;font-size:17px}footer a{color:#1a0610;font-weight:600}
+footer small{display:block;margin-top:18px;opacity:.8}
+@media(max-width:760px){footer .w{grid-template-columns:1fr}}
+</style>
+<footer id="contact"><div class="w">
+  <div><h2>Let's build the next one.</h2><p style="margin-top:14px">MBA in IT Management (NMIMS) · B.E. Computer Science · open to BI, analytics engineering and AI automation roles.</p></div>
+  <div>
+    <p>arpitpachori99@gmail.com</p>
+    <p>+91 63762 36645</p>
+    <p><a href="https://www.linkedin.com/in/arpit-pachori-37216a160">linkedin.com/in/arpit-pachori-37216a160</a></p>
+    <small>Screens show anonymised demo data. Built at Clearship Forwarders, Mumbai.</small>
+  </div>
+</div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(3,12,22,.88)}
+dialog img{max-width:96vw;max-height:86vh;border-radius:10px}
+dialog p{color:var(--ink);margin:10px 0 0;text-align:center}
+dialog button{position:fixed;top:14px;right:16px;width:44px;height:44px;border-radius:50%;border:0;background:var(--pink);color:#fff;font-size:22px;cursor:pointer}
+</style>
+<dialog id="lb"><button id="lbx" aria-label="Close">×</button><img id="lbi" alt=""><p id="lbc"></p></dialog>
+
+<script>
+{
+const C=[
+["02-compass-treasury","The Treasury","Two chests open the year: top line and gross profit, with the margin kept between them."],
+["03-compass-tree","The Banyan","Offices are branches, customers are leaves, salespeople are roots. Leaf colour shows growth."],
+["04-compass-cards","The Branch table","Each office deals its customers as cards; turn one over for income, GP and who sells to them."],
+["05-compass-fleet","The Fleet","Carrier profitability: GP per box against volume, sorting lines into flagships, workhorses and drifters."],
+["06-compass-scales","Collect & Prepaid","Who pays the freight and what it leaves us, month by month and by office."],
+["07-compass-passport","Agent passport","Every overseas agent's shipping record stamped month by month, with shippers, carriers and trend."]];
+const G=[
+["12-crm","CRM productivity","Account-holder workload, on-board profitability and jobs over time, for management only."],
+["13-doc","Doc team voyage board","Every booking's journey through 11 documentation milestones, with late counts at each stop."],
+["10-sales-kit","Sales Kit","The company deck and region flyers, ready to download or send to a customer."],
+["11-academy","Academy","Induction, systems and service-standard modules with progress tracking."]];
+const card=([i,t,d],tag)=>`<${tag}><button class="shot" data-i="${i}" aria-label="Enlarge: ${t}"><img src="i/${i}.jpg" alt="${t}" loading="lazy"></button>${tag=='figure'?`<figcaption><b>${t}</b><span>${d}</span></figcaption>`:`<h3>${t}</h3><p>${d}</p>`}</${tag}>`;
+const rail=document.getElementById('rail');rail.innerHTML=C.map(c=>card(c,'figure')).join('');
+document.getElementById('grid').innerHTML=G.map(c=>card(c,'div')).join('');
+const P=[["pbi-do","Daily Outstanding","Total, not due and critical overdue, ageing buckets, DSO and weekly collection target vs actual."],
+["pbi-fp","Financial Planning","ETD-wise receivables by age band, with the critical 45+ breakdown by customer and salesperson."],
+["pbi-dc","Daily Collections","Collected vs invoiced, on-time %, customer payment ratings and the monthly collection trend."],
+["pbi-oe","Ocean Export target vs achieved","Container volume against branch targets, freight and pay terms, and long-stay cargo."]];
+document.getElementById('pgrid').innerHTML=P.map(c=>card(c,'div')).join('');
+const step=d=>{const f=rail.querySelector('figure');rail.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>step(-1);document.getElementById('next').onclick=()=>step(1);
+rail.tabIndex=0;rail.addEventListener('keydown',e=>{if(e.key=='ArrowRight'){e.preventDefault();step(1)}if(e.key=='ArrowLeft'){e.preventDefault();step(-1)}});
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi'),lbc=document.getElementById('lbc');
+document.addEventListener('click',e=>{const b=e.target.closest('.shot');if(!b)return;const im=b.querySelector('img');lbi.src=im.src;lbi.alt=im.alt;lbc.textContent=im.alt;lb.showModal()});
+document.getElementById('lbx').onclick=()=>lb.close();lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>
